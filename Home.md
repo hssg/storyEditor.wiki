@@ -1,0 +1,3 @@
+# Heider-Simmel-Story-Generator Forum
+
+This is the place to share your HS stories with the world...
